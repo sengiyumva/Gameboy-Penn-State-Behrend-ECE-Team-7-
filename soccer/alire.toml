@@ -1,0 +1,15 @@
+name = "soccer"
+description = "soccer"
+version = "0.1.0-dev"
+
+authors = ["Sengiyumva Mathias"]
+maintainers = ["Sengiyumva Mathias <mathiassengi8@gmail.com>"]
+maintainers-logins = ["sengiyumva"]
+licenses = "MIT"
+website = ""
+tags = ["game", "gameboy", "embedded"]
+
+executables = ["soccer"]
+
+[[depends-on]]
+raylib = "^2.0.0"
